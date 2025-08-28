@@ -1,0 +1,197 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .hide-scrollbar {
+        &::-webkit-scrollbar {
+        display: none;
+        }
+
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}
+/* Index  */
+
+body {
+    @apply text-center text-2xl font-extralight
+}
+
+svg {
+    @apply fill-current
+}
+
+p {
+    @apply text-xl italic text-zinc-700 text-center
+}
+
+input {
+    @apply text-center shadow-xl
+}
+
+button {
+    @apply m-2 p-8 w-[150px] bg-white rounded-2xl 
+}
+
+button:hover {
+    @apply duration-700 scale-105 ease-in-out
+}
+
+a {
+    @apply mr-4 text-xl italic
+}
+
+.to-menu {
+    @apply fixed top-8 left-8 p-8 rounded-full
+}
+
+.to-menu:hover {
+    @apply cursor-pointer text-white bg-zinc-700 duration-300 ease-in-out scale-105
+}
+
+/* Play Game */
+
+.player-card {
+    @apply rounded-3xl shadow-2xl
+}
+
+.player-card:hover {
+    @apply duration-700 scale-105 ease-out
+}
+
+.player-header-bubble {
+    @apply flex justify-center items-center w-[80px] h-[80px] rounded-full bg-white
+}
+
+.name-container {
+    @apply flex flex-col justify-center items-end
+}
+
+.interface-container {
+    @apply flex justify-center items-center w-screen h-screen
+}
+
+/* Create Player */
+
+.creation-container {
+    @apply relative flex flex-col justify-center m-auto bg-zinc-300 w-5/12 h-screen text-zinc-700 shadow-2xl
+}
+
+.archetype {
+    @apply rounded-full
+}
+
+.archetype:hover {
+    @apply duration-500 scale-110
+}
+
+.hit-value:hover {
+    @apply duration-700 scale-[1.55]
+}
+
+.create-player {
+    @apply m-8 rounded-full shadow-xl w-[60px] h-[60px] flex justify-center items-center
+}
+
+.create-player:hover {
+    @apply bg-zinc-700 text-zinc-300 duration-700 scale-105
+}
+
+
+
+.file-btn:hover { 
+    @apply bg-zinc-700 transition duration-1000 ease-in-out text-zinc-300
+}
+
+/* Menu */
+
+.game-title {
+    @apply mb-40 text-[150px] font-pacifico text-zinc-700
+}
+
+.animation {
+    @apply w-[75%] mb-16 rounded-2xl;
+}
+
+.menu-container {
+    @apply bg-zinc-300 fixed flex flex-col items-center justify-center w-screen h-screen z-10;
+}
+
+.btn-container {
+    @apply flex flex-row items-center justify-center h-full;
+}
+
+.menu-btn {
+  @apply relative flex items-center text-zinc-700 bg-zinc-100 m-4 p-6 w-80 h-28 rounded-full shadow-2xl;
+}
+
+.menu-btn:hover {
+    @apply bg-zinc-700 text-zinc-300 duration-1000 ease-in-out;
+}
+
+.menu-btn-layout {
+    @apply grid grid-cols-2;
+}
+
+.icon {
+  @apply absolute left-6;
+}
+
+.name {
+  @apply w-full text-center
+}
+
+/* Game Settings  */
+
+h2 {
+    @apply italic mb-10 text-xl text-zinc-700
+}
+
+.settings-container {
+    @apply flex flex-row items-center justify-center gap-40
+}
+
+.keybinds {
+    @apply grid grid-cols-3
+}
+
+.key {
+    @apply flex items-center justify-center cursor-pointer text-zinc-700 bg-white m-4 p-4 w-60 h-32 rounded-xl shadow-lg text-4xl
+}
+
+.key:hover {
+    @apply duration-1000 bg-zinc-700 text-zinc-300 ease-in-out
+}
+
+.settings-option {
+    @apply flex items-center justify-center cursor-pointer text-zinc-700 bg-white m-4 p-4 w-60 h-32 rounded-xl shadow-lg text-4xl
+}
+
+.settings-option:hover {
+    @apply duration-1000 bg-zinc-700 text-zinc-300 ease-in-out
+}
+
+.change-history {
+    @apply fixed top-8 right-8 p-8 rounded-full
+}
+
+.change-history:hover {
+    @apply cursor-pointer text-white bg-zinc-700 duration-300 ease-in-out scale-105
+}
+
+.history-btn:hover {
+    @apply cursor-pointer text-zinc-100 bg-zinc-700 duration-300 ease-in-out scale-105
+}
+
+.drop-down {
+    @apply text-zinc-700 rounded-xl
+}
+
+.drop-down:hover {
+    @apply cursor-pointer scale-110 duration-300 rounded-xl
+}
+
